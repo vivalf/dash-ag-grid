@@ -9,7 +9,7 @@ on:
       node-version:
         required: true
         type: string
-    workflow_dispatch:
+  workflow_dispatch:
       inputs:
         environment:
           description: 'Deploy environment'
