@@ -88,6 +88,9 @@ export const GRID_MAYBE_FUNCTIONS = {
     // Localisation
     getLocaleText: 1,
 
+    //MasterDetail
+    detailCellRenderer: 1,
+
     // Miscellaneous
     getDocument: 1,
     isRowMaster: 1,
