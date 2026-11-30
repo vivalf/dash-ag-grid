@@ -10,6 +10,13 @@ on:
         required: true
         type: string
 
+  workflow_dispatch:
+    inputs:
+      environment:
+        description: 'Deploy environment'
+        required: true
+        type: string
+
 jobs:
   build-and-validate:
     runs-on: ubuntu-latest
